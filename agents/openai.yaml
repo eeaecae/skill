@@ -1,0 +1,7 @@
+interface:
+  display_name: "XRD 分析与制图"
+  short_description: "解析常见 XRD 数据，识别衍射峰并生成可发表的矢量图。"
+  default_prompt: "使用 $xrd-analysis 分析这批 XRD 数据并生成叠图、峰表和摘要。"
+
+policy:
+  allow_implicit_invocation: true
